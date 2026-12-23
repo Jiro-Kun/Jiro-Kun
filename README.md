@@ -84,17 +84,20 @@ A phone-friendly product photography and catalogue workflow built with Node.js, 
 - 🥇 **1st Place** — ITSupportToolkit
 - 🥈 **2nd Place** — ARGreenSort
 
-## github-metrics
+## live-stats
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jiro-Kun&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jiro-Kun&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Jiro-Kun&theme=tokyonight&hide_border=true)
+![GitHub contribution history](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jiro-Kun&theme=github_dark)
 
 </div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jiro-Kun&theme=github_dark" alt="GitHub profile statistics" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=Jiro-Kun&theme=tokyonight&hide_border=true&timezone=Asia%2FKuala_Lumpur" alt="GitHub contributions and streak statistics" width="49%" />
+</div>
+
+> Stats are generated from GitHub activity. Coding-time tracking is not displayed because it requires a separate WakaTime account and editor integration.
 
 ## currently-exploring
 
