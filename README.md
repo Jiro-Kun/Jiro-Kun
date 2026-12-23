@@ -84,11 +84,13 @@ A phone-friendly product photography and catalogue workflow built with Node.js, 
 - 🥇 **1st Place** — ITSupportToolkit
 - 🥈 **2nd Place** — ARGreenSort
 
-## contribution-streak
+## contribution-activity
 
 <div align="center">
 
 ![GitHub Contribution Streak](https://streak-stats.demolab.com?user=Jiro-Kun&theme=tokyonight&hide_border=true&timezone=Asia%2FKuala_Lumpur)
+
+![GitHub Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=Jiro-Kun&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
