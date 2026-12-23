@@ -92,7 +92,7 @@ A phone-friendly product photography and catalogue workflow built with Node.js, 
 
 ![GitHub Contribution Streak](https://streak-stats.demolab.com?user=Jiro-Kun&theme=tokyonight&hide_border=true&timezone=Asia%2FKuala_Lumpur)
 
-![GitHub Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=Jiro-Kun&theme=tokyo-night&hide_border=true&area=true)
+![GitHub Contribution Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jiro-Kun&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
