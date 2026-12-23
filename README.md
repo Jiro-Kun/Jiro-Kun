@@ -84,20 +84,13 @@ A phone-friendly product photography and catalogue workflow built with Node.js, 
 - 🥇 **1st Place** — ITSupportToolkit
 - 🥈 **2nd Place** — ARGreenSort
 
-## live-stats
+## contribution-streak
 
 <div align="center">
 
-![GitHub contribution history](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jiro-Kun&theme=github_dark)
+![GitHub Contribution Streak](https://streak-stats.demolab.com?user=Jiro-Kun&theme=tokyonight&hide_border=true&timezone=Asia%2FKuala_Lumpur)
 
 </div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jiro-Kun&theme=github_dark" alt="GitHub profile statistics" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=Jiro-Kun&theme=tokyonight&hide_border=true&timezone=Asia%2FKuala_Lumpur" alt="GitHub contributions and streak statistics" width="49%" />
-</div>
-
-> Stats are generated from GitHub activity. Coding-time tracking is not displayed because it requires a separate WakaTime account and editor integration.
 
 ## currently-exploring
 
