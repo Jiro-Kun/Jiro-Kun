@@ -12,7 +12,7 @@
 
 Software Developer · AI/LLM Research · IT Systems
 
-Building practical software, experimenting with local AI, and connecting applications with real-world systems.
+Building practical software, exploring emerging technologies, and connecting applications with real-world systems.
 
 *JDev Technology — Just Develop It.*
 
@@ -30,7 +30,7 @@ I am a developer with a background in computer system operations and a strong in
 My work and experiments currently span:
 
 - **Software engineering** — Windows desktop tools, web applications, APIs, and automation.
-- **AI and language models** — local LLM experimentation, inference, and AI-assisted applications.
+- **AI and intelligent applications** — exploring machine learning concepts, automation, and practical AI use cases.
 - **IT systems** — troubleshooting, system administration, networking, and self-hosted services.
 - **R&D and embedded technology** — augmented reality, computer vision, and ESP32-based prototypes.
 
@@ -58,7 +58,6 @@ My work and experiments currently span:
 **AI, infrastructure and hardware**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -67,13 +66,13 @@ My work and experiments currently span:
 ## selected-work
 
 ### ITSupportToolkit
-A Windows IT support and maintenance toolkit built with C#/.NET and WPF, with offline local-AI integration and technician-focused utilities.
+A desktop productivity toolkit for IT support professionals, designed to streamline routine troubleshooting, diagnostics, and system-maintenance workflows.
 
 ### ARGreenSort
 An augmented-reality and computer-vision waste-sorting project combining software with ESP32 and sensor-based hardware.
 
 ### Project Prospect
-An ongoing local language-model and assistant R&D project. Current work includes establishing the Python/PyTorch GPU foundation for future model experiments.
+An ongoing R&D project exploring intelligent software, experimentation, and new approaches to practical digital tools.
 
 ### Product Photo Checklist
 A phone-friendly product photography and catalogue workflow built with Node.js, local file storage, search, and desktop management tools.
@@ -99,7 +98,7 @@ A phone-friendly product photography and catalogue workflow built with Node.js, 
 
 ## currently-exploring
 
-- Local AI assistants and LLM inference.
+- Applied AI, automation, and software experimentation.
 - Software architecture and maintainable .NET applications.
 - Self-hosted infrastructure, APIs, and deployment.
 - Practical computer-vision and hardware-integrated applications.
