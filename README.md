@@ -81,6 +81,8 @@ A phone-friendly product photography and catalogue workflow built with Node.js, 
 
 ## recognition
 
+**EXSPO TVET@KKDW 2026**
+
 - 🥇 **1st Place** — ITSupportToolkit
 - 🥈 **2nd Place** — ARGreenSort
 
