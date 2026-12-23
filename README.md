@@ -7,9 +7,14 @@
 
 # Jiro-Kun
 
-### Software Developer · AI/LLM Research · IT Systems
+### JDev Technology
+**Just Develop It.**
+
+Software Developer · AI/LLM Research · IT Systems
 
 Building practical software, experimenting with local AI, and connecting applications with real-world systems.
+
+*JDev Technology — Just Develop It.*
 
 [![GitHub followers](https://img.shields.io/github/followers/Jiro-Kun?label=Followers&style=flat&logo=github)](https://github.com/Jiro-Kun?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=Jiro-Kun&style=flat&label=Profile%20views)](https://github.com/Jiro-Kun)
